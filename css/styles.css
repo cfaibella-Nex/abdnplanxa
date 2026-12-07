@@ -807,3 +807,12 @@ main:focus { outline: none; }
   .rw--pile .rw__item { width: 90%; }
   .rw--pile .rw-card { padding: 26px 20px 20px; }
 }
+
+/* ===== v13 · targeta enllaçada (Línea Directa) ===== */
+.ab-g__card--link { padding: 0; }
+.ab-g__link { display: flex; align-items: center; gap: 14px; width: 100%; min-height: inherit; padding: 14px 18px; border-radius: inherit; color: inherit; text-decoration: none; }
+.ab-g__link:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+.ab-g__ext { flex: none; width: 18px; height: 18px; margin-left: auto; fill: none; stroke: var(--navy); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; opacity: .55; transition: opacity .2s ease, transform .2s ease; }
+.ab-g__card--link:hover .ab-g__ext { opacity: 1; transform: translate(2px, -2px); }
+.ab-g__card--link:hover .ab-g__text { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 520px) { .ab-g__link { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px; } .ab-g__ext { position: absolute; right: 12px; top: 12px; } }
